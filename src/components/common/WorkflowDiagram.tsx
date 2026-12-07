@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import { cn } from '@/lib/utils'
 
 export interface WorkflowDiagramProps {
@@ -34,11 +33,8 @@ export function WorkflowDiagram({
           const active = i === activeStepIndex
           const completed = i < activeStepIndex
           return (
-            <motion.div
+            <div
               key={step}
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: i * 0.15, duration: 0.4 }}
               className="flex flex-col items-center gap-1.5 relative z-10"
             >
               <div
@@ -68,7 +64,7 @@ export function WorkflowDiagram({
               {i < steps.length - 1 && (
                 <div className="absolute -top-1/2 left-1/2 -translate-x-1/2 w-px h-8 bg-white/8 z-0" />
               )}
-            </motion.div>
+            </div>
           )
         })}
       </div>

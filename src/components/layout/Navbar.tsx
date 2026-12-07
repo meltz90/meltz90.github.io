@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Menu, X, Download } from 'lucide-react'
+import { Menu, X, Download } from '@/components/ui/icons'
 import { useScrollSpy } from '@/hooks/useScrollSpy'
 import { personal } from '@/data/personal'
 import { navItems } from '@/data/nav'

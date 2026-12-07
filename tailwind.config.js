@@ -51,6 +51,7 @@ export default {
         'fade-in': 'fadeIn 0.6s ease-out forwards',
         'fade-up': 'fadeUp 0.7s ease-out forwards',
         'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'pulse-node': 'pulseNode 2s ease-in-out infinite',
       },
       keyframes: {
         fadeIn: {
@@ -60,6 +61,10 @@ export default {
         fadeUp: {
           '0%': { opacity: '0', transform: 'translateY(24px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        pulseNode: {
+          '0%, 100%': { transform: 'scale(1)', opacity: '0.6' },
+          '50%': { transform: 'scale(1.4)', opacity: '1' },
         },
       },
     },

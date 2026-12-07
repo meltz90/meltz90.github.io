@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import { experience } from '@/data/experience'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
 import { SectionHeader } from '@/components/ui/SectionHeader'
@@ -32,12 +31,8 @@ export function Experience() {
           {experience.map((entry, i) => {
             const isLeft = i % 2 === 0
             return (
-              <motion.div
+              <div
                 key={entry.id}
-                initial={{ opacity: 0, x: isLeft ? -40 : 40 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, amount: 0.18 }}
-                transition={{ duration: 0.7 }}
                 className={cn(
                   'relative mb-14',
                   isLeft ? 'pr-[52%]' : 'pl-[52%]',
@@ -94,7 +89,7 @@ export function Experience() {
                     ))}
                   </div>
                 </div>
-              </motion.div>
+              </div>
             )
           })}
         </div>

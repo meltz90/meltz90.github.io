@@ -1,4 +1,3 @@
-import { motion } from 'framer-motion'
 import { WorkflowDiagram } from '@/components/common/WorkflowDiagram'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
 import { SectionHeader } from '@/components/ui/SectionHeader'
@@ -99,9 +98,8 @@ export function AIAutomation() {
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {automations.map((auto) => (
-            <motion.div
+            <div
               key={auto.id}
-              whileHover={{ y: -6 }}
               className={cn(
                 'rounded-card border border-white/6 bg-card p-6 hover:border-white/12 hover:shadow-glow transition-all duration-300 flex flex-col',
                 auto.status === 'completed' ? 'border-success/20' : '',
@@ -133,7 +131,7 @@ export function AIAutomation() {
                 {auto.description}
               </p>
               <WorkflowDiagram title="Workflow" />
-            </motion.div>
+            </div>
           ))}
         </div>
       </Container>

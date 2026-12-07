@@ -1,6 +1,4 @@
-import { useState, useEffect } from 'react'
-import { motion } from 'framer-motion'
-import { ArrowRight, Mail, Download } from 'lucide-react'
+import { ArrowRight, Mail, Download } from '@/components/ui/icons'
 import { personal } from '@/data/personal'
 import { Button } from '@/components/ui/Button'
 import { Avatar } from '@/components/ui/Avatar'
@@ -9,8 +7,7 @@ import { ScrollReveal } from '@/components/ui/ScrollReveal'
 
 /**
  * Hero section.
- * Animated workflow visualization: nodes represent system components, a pulse
- * travels along edges to suggest intelligent automation in motion.
+ * Animated workflow visualization using CSS keyframes (no framer-motion).
  */
 const NODES = [
   { id: 'n1', x: 10, y: 40, label: 'Trigger' },
@@ -26,17 +23,6 @@ const EDGES = [
 ]
 
 export function Hero() {
-  const [pulseIndex, setPulseIndex] = useState(0)
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setPulseIndex((i) => (i + 1) % EDGES.length)
-    }, 2200)
-    return () => clearInterval(timer)
-  }, [])
-
-  const activeEdge = EDGES[pulseIndex]
-
   return (
     <section
       id="hero"
@@ -57,63 +43,45 @@ export function Hero() {
         />
       </div>
 
-      {/* Animated workflow visualization */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-40">
-        <svg className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[420px]" aria-hidden="true">
-          <defs>
-            <marker
-              id="arrow"
-              markerWidth="8"
-              markerHeight="8"
-              refX="6"
-              refY="2"
-              orient="auto"
-              markerUnits="strokeWidth"
-            >
-              <path d="M0,0 L0,4 L4,2 Z" fill="#6366F1" />
-            </marker>
-          </defs>
-          {EDGES.map(([from, to]) => {
+      {/* Animated workflow visualization (CSS keyframe-based) */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-30">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[420px] relative">
+          {EDGES.map(([from, to], i) => {
             const a = NODES.find((n) => n.id === from)
             const b = NODES.find((n) => n.id === to)
             if (!a || !b) return null
-            const active = activeEdge[0] === from && activeEdge[1] === to
+            const dx = b.x - a.x
+            const dy = b.y - a.y
+            const length = Math.sqrt(dx * dx + dy * dy)
+            const angle = Math.atan2(dy, dx) * (180 / Math.PI)
             return (
-              <motion.line
+              <div
                 key={from + to}
-                x1={a.x}
-                y1={a.y}
-                x2={b.x}
-                y2={b.y}
-                stroke={active ? '#22D3EE' : '#6366F1'}
-                strokeWidth={active ? 2.5 : 1.2}
-                strokeOpacity={active ? 1 : 0.35}
-                markerEnd="url(#arrow)"
-                animate={{ strokeDasharray: active ? '12 12' : '0 0', strokeDashoffset: active ? -24 : 0 }}
-                transition={{ duration: 1.2, repeat: Infinity, ease: 'linear' }}
+                className="absolute bg-accent/40 rounded-full h-px origin-left transition-colors duration-300 animate-pulse-slow"
+                style={{
+                  left: `${a.x}px`,
+                  top: `${a.y}px`,
+                  width: `${length}px`,
+                  transform: `rotate(${angle}deg)`,
+                  animationDelay: `${i * 0.4}s`,
+                }}
               />
             )
           })}
-          {NODES.map((node) => (
-            <motion.circle
+          {NODES.map((node, i) => (
+            <div
               key={node.id}
-              cx={node.x}
-              cy={node.y}
-              r={5}
-              fill="#6366F1"
-              animate={{
-                scale: [1, 1.4, 1],
-                opacity: [0.6, 1, 0.6],
-              }}
-              transition={{
-                duration: 2,
-                repeat: Infinity,
-                delay: NODES.indexOf(node) * 0.4,
-                ease: 'easeInOut',
+              className="absolute rounded-full bg-accent shadow-[0_0_12px_rgba(99,102,241,0.6)] animate-pulse-node"
+              style={{
+                left: `${node.x - 3}px`,
+                top: `${node.y - 3}px`,
+                width: '6px',
+                height: '6px',
+                animationDelay: `${i * 0.4}s`,
               }}
             />
           ))}
-        </svg>
+        </div>
       </div>
 
       <div className="relative z-10 flex-1 flex flex-col lg:flex-row items-center justify-center gap-12 px-4 sm:px-6 lg:px-8 pt-12 pb-20">

@@ -1,5 +1,9 @@
 import { useParams } from 'react-router-dom'
-import { ArrowLeft, FileText, Image as ImageIcon } from 'lucide-react'
+import {
+  ArrowLeft,
+  FileText,
+  Image as ImageIcon,
+} from '@/components/ui/icons'
 import { Link } from 'react-router-dom'
 import { projects } from '@/data/projects'
 import { getCaseStudy } from '@/data/caseStudies'

@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { projects, projectCategories } from '@/data/projects'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
@@ -54,18 +53,11 @@ export function Projects() {
         </ScrollReveal>
 
         {/* Project grid */}
-        <AnimatePresence>
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
-          >
-            {filtered.map((project) => (
-              <ProjectCard key={project.id} project={project} />
-            ))}
-          </motion.div>
-        </AnimatePresence>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filtered.map((project) => (
+            <ProjectCard key={project.id} project={project} />
+          ))}
+        </div>
 
         {filtered.length === 0 && (
           <div className="mt-12 text-center py-20">
@@ -81,10 +73,7 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
   const hasDemo = Boolean(project.liveUrl)
 
   return (
-    <motion.div
-      whileHover={{ y: -6 }}
-      className="group relative rounded-card border border-white/6 bg-card overflow-hidden hover:border-white/12 hover:shadow-glow transition-all duration-300"
-    >
+    <div className="group relative rounded-card border border-white/6 bg-card overflow-hidden hover:border-white/12 hover:shadow-glow transition-all duration-300">
       <div className="relative h-48 overflow-hidden">
         <img
           src={project.image}
@@ -140,6 +129,6 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
           ) : null}
         </div>
       </div>
-    </motion.div>
+    </div>
   )
 }

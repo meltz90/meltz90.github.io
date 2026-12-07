@@ -1,5 +1,11 @@
 import { Link } from 'react-router-dom'
-import { ChevronUp, Github, Mail, MapPin, Download } from 'lucide-react'
+import {
+  ChevronUp,
+  Github,
+  Mail,
+  MapPin,
+  Download,
+} from '@/components/ui/icons'
 import { personal } from '@/data/personal'
 import { email } from '@/data/social'
 import { navItems } from '@/data/nav'
