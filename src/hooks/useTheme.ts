@@ -28,7 +28,12 @@ export function useTheme() {
 
   useEffect(() => {
     setMounted(true)
-    const stored = localStorage.getItem(THEME_KEY) as Theme | null
+    let stored: Theme | null = null
+    try {
+      stored = localStorage.getItem(THEME_KEY) as Theme | null
+    } catch {
+      // localStorage may be unavailable in private browsing
+    }
     if (stored === 'light' || stored === 'dark') {
       applyTheme(stored)
       return

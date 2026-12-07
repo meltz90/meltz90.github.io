@@ -11,6 +11,7 @@ import { Home } from '@/pages/Home'
 import { CaseStudy } from '@/pages/CaseStudy'
 import { Navbar } from '@/components/layout/Navbar'
 import { Footer } from '@/components/layout/Footer'
+import { ErrorBoundary } from '@/components/ui/ErrorBoundary'
 
 /**
  * App router.
@@ -39,7 +40,7 @@ function AppRouter() {
   }, [])
 
   return (
-    <>
+    <ErrorBoundary>
       <ScrollRestoration />
       <Navbar />
       <Routes>
@@ -48,7 +49,7 @@ function AppRouter() {
         <Route path="projects/:id" element={<CaseStudy />} />
       </Routes>
       <Footer />
-    </>
+    </ErrorBoundary>
   )
 }
 
