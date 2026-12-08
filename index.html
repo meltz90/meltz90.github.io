@@ -3,12 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mel Catuiran — Solutions Architect & UI/UX Designer</title>
-<meta name="description" content="Mel Catuiran — Solutions Architect & UI/UX Designer from Manila. HR & talent products, enterprise systems and workflow automation since 2006.">
-<meta property="og:title" content="Mel Catuiran — Solutions Architect & UI/UX Designer">
-<meta property="og:description" content="HR & talent products, enterprise systems and workflow automation. Manila, since 2006.">
-<meta property="og:image" content="assets/og.jpg">
+<title>Mel Catuiran — Solutions Architect & UI/UX Designer | Manila, Philippines</title>
+<meta name="description" content="Mel Catuiran is a Solutions Architect and UI/UX Designer based in Manila, Philippines. HR & talent products, enterprise systems, AI workflow automation (n8n), systems integration and digital transformation since 2006. Open to project collaborations, architecture consulting and design partnerships.">
+<meta name="keywords" content="Solutions Architect Philippines, UI/UX Designer Manila, AI Automation Specialist Philippines, n8n Automation Specialist, Systems Architect, Enterprise Solutions Architect, HRIS Solutions Architect, Business Process Automation, AI Workflow Automation, Systems Integration Specialist, Digital Transformation Specialist, IT Solutions Consultant">
+<meta name="author" content="Mel Catuiran">
+<meta name="language" content="English">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://meltz90.github.io/">
+<meta name="google-site-verification" content="XXXXXXXXXXXXXX">
+<meta name="msvalidate.01" content="XXXXXXXXXXXXXX">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mel Catuiran — Solutions Architect & UI/UX Designer | Manila, Philippines">
+<meta property="og:description" content="Solutions Architect and UI/UX Designer based in Manila, Philippines. HR & talent products, enterprise systems, AI workflow automation (n8n), systems integration and digital transformation since 2006.">
+<meta property="og:url" content="https://meltz90.github.io/">
+<meta property="og:site_name" content="Mel Catuiran — Portfolio">
+<meta property="og:image" content="https://meltz90.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mel Catuiran — Solutions Architect & UI/UX Designer">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mel Catuiran — Solutions Architect & UI/UX Designer | Manila, Philippines">
+<meta name="twitter:description" content="Solutions Architect and UI/UX Designer based in Manila, Philippines. HR & talent products, enterprise systems, AI workflow automation (n8n), systems integration and digital transformation.">
+<meta name="twitter:image" content="https://meltz90.github.io/assets/og.jpg">
+<meta name="twitter:creator" content="@meltz90">
 <meta name="theme-color" content="#EEECE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0B0B0A" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230E0E0C'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23C8FF3D'%3EMC%3C/text%3E%3C/svg%3E">
@@ -125,6 +142,15 @@ kbd{font-family:var(--mono);font-size:.68rem;padding:.1rem .35rem;border:1px sol
 .wordmark-clip{overflow:hidden;margin-inline:calc(var(--pad) * -.15)}
 @keyframes rise{to{transform:none}}
 
+/* ───────────────────────── Breadcrumb ───────────────────────── */
+.breadcrumbs{color:var(--muted);font-size:.78rem;padding-block:.5rem}
+.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none}
+.breadcrumbs li{display:inline-flex;align-items:center;gap:.35rem}
+.breadcrumbs li a{color:var(--muted);text-decoration:none;border-bottom:1px solid transparent}
+.breadcrumbs li a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.breadcrumbs li::before{content:"›";color:var(--muted);margin-left:.1rem}
+.breadcrumbs li:first-child::before{content:none;margin:0}
+
 /* ───────────────────────── Marquee ───────────────────────── */
 .marquee{border-block:1px solid var(--line);overflow:hidden;padding:1.1rem 0;background:var(--surface)}
 .marquee-track{display:flex;gap:2.5rem;width:max-content;animation:scroll 38s linear infinite}
@@ -228,6 +254,40 @@ section{scroll-margin-top:5rem}
 .cap-body p{grid-column:2;color:var(--muted);max-width:60ch;font-size:1.05rem}
 .cap[open] .cap-body{animation:open .5s var(--ease)}
 @keyframes open{from{opacity:0;transform:translateY(-8px)}}
+
+/* ───────────────────────── FAQ ───────────────────────── */
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) 2.5rem;gap:1rem;align-items:center;padding:1.5rem .4rem;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq .q{font-size:clamp(1.3rem,3vw,2.4rem);font-weight:600;letter-spacing:-.04em;line-height:1.1}
+.faq .a{grid-column:1 / -1;padding:0 .4rem 1.8rem;color:var(--muted);max-width:60ch;font-size:1.05rem}
+.faq[open] summary .q{color:var(--accent)}
+.faq[open] .a{animation:open .5s var(--ease)}
+.faq .mono{color:var(--muted)}
+
+/* ───────────────────────── Blog / Insights ───────────────────────── */
+.blog{border-top:1px solid var(--line)}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.blog-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .5s var(--ease)}
+.blog-card:hover{border-color:var(--line-strong);transform:translateY(-4px)}
+.blog-card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.7rem}
+.blog-title{font-size:1.2rem;font-weight:600;letter-spacing:-.03em;line-height:1.15}
+.blog-meta{color:var(--muted);font-size:.88rem;display:flex;gap:1rem;flex-wrap:wrap}
+.blog-excerpt{color:var(--muted);font-size:1.05rem}
+.blog-search{margin-bottom:1.5rem;position:relative;max-width:420px}
+.blog-search input{width:100%;padding:.75rem 1rem .75rem 2.6rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.95rem}
+.blog-search input:focus{outline:2px solid var(--accent);outline-offset:3px;border-radius:12px}
+.blog-search svg{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+
+/* ───────────────────────── Hire / Lead Gen ───────────────────────── */
+.hire{background:var(--ink);color:var(--bg);border-radius:clamp(22px,3vw,40px);margin:0 clamp(.5rem,1.2vw,1rem);padding-block:clamp(5rem,14vh,10rem);position:relative;overflow:hidden}
+.hire .eyebrow{color:color-mix(in oklab,var(--bg) 60%,transparent)}
+.hire h2{font-size:clamp(3rem,9vw,8rem);font-weight:700;letter-spacing:-.06em;line-height:.9}
+.hire h2 .serif{color:var(--accent)}
+[data-theme="dark"] .hire h2 .serif{color:#2E2BFF}
+.hire p{color:color-mix(in oklab,var(--bg) 62%,transparent);max-width:46ch;margin-top:1.6rem;font-size:1.1rem}
+.hire-row{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:3rem}
 
 /* ───────────────────────── Contact ───────────────────────── */
 .contact{background:var(--ink);color:var(--bg);border-radius:clamp(22px,3vw,40px);margin:0 clamp(.5rem,1.2vw,1rem);padding-block:clamp(5rem,14vh,10rem);position:relative;overflow:hidden}
@@ -336,6 +396,149 @@ section{scroll-margin-top:5rem}
   .wordmark span{transform:none}
 }
 </style>
+
+<!-- JSON-LD structured data (Person, WebSite, ProfilePage, Service, BreadcrumbList) -->
+<script id="mc-schema" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://meltz90.github.io/#person",
+      "name": "Mel Catuiran",
+      "jobTitle": "Solutions Architect & UI/UX Designer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Independent / Self-employed"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Manila",
+        "addressCountry": "PH"
+      },
+      "nationality": "PH",
+      "email": "mg.catuiran@gmail.com",
+      "url": "https://meltz90.github.io/",
+      "sameAs": [
+        "https://linkedin.com/in/meltz90",
+        "https://github.com/meltz90"
+      ],
+      "knowsAbout": [
+        "Solutions Architecture",
+        "UI/UX Design",
+        "HR Tech",
+        "AI Workflow Automation",
+        "n8n",
+        "Systems Integration",
+        "Digital Transformation",
+        "Enterprise Systems",
+        "Mobile App Design",
+        "Design Systems",
+        "Pre-Sales",
+        "Technical Strategy"
+      ],
+      "hasOccupation": {
+        "@type": "Occupation",
+        "name": "Solutions Architect",
+        "description": "Designs and architects HR & talent products, enterprise systems and workflow automations."
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://meltz90.github.io/#website",
+      "url": "https://meltz90.github.io/",
+      "name": "Mel Catuiran — Portfolio",
+      "description": "Portfolio of Mel Catuiran, Solutions Architect & UI/UX Designer based in Manila, Philippines.",
+      "publisher": {
+        "@id": "https://meltz90.github.io/#person"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://meltz90.github.io/#work",
+        "query-input": "required"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://meltz90.github.io/#profilepage",
+      "url": "https://meltz90.github.io/",
+      "name": "Mel Catuiran — Portfolio",
+      "about": {
+        "@id": "https://meltz90.github.io/#person"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://meltz90.github.io/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://meltz90.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Work",
+          "item": "https://meltz90.github.io/#work"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "About",
+          "item": "https://meltz90.github.io/#about"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Contact",
+          "item": "https://meltz90.github.io/#contact"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://meltz90.github.io/#service-uiux",
+      "serviceType": "UI/UX Design",
+      "provider": {
+        "@id": "https://meltz90.github.io/#person"
+      },
+      "areaServed": { "@type": "Country", "name": "Philippines" },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceLanguage": ["English", "Filipino"]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://meltz90.github.io/#service-architecture",
+      "serviceType": "System Architecture",
+      "provider": {
+        "@id": "https://meltz90.github.io/#person"
+      },
+      "areaServed": { "@type": "Country", "name": "Philippines" },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceLanguage": ["English"]
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://meltz90.github.io/#service-automation",
+      "serviceType": "AI Workflow Automation (n8n)",
+      "provider": {
+        "@id": "https://meltz90.github.io/#person"
+      },
+      "areaServed": { "@type": "Country", "name": "Philippines" },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceLanguage": ["English"]
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -366,10 +569,16 @@ section{scroll-margin-top:5rem}
     <span>Manila, PH · GMT+8</span>
     <span>In the web industry since 2006</span>
   </div>
+  <nav class="breadcrumbs mono" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="#top">Home</a></li>
+      <li aria-current="page">Portfolio</li>
+    </ol>
+  </nav>
 
   <div class="hero-grid">
     <div>
-      <p class="hero-lede">Solutions architect &amp; UI/UX designer making complex systems feel <span class="serif">effortlessly human.</span></p>
+      <h1 class="hero-lede" id="main-heading">Solutions architect &amp; UI/UX designer making complex systems feel <span class="serif">effortlessly human.</span></h1>
       <p class="hero-sub">I design and architect HR &amp; talent products, enterprise systems and workflow automations, bridging human intuition and technical systems for 20+ years.</p>
       <div class="cta-row">
         <a href="#work" class="btn btn-solid">See selected work
@@ -489,6 +698,71 @@ section{scroll-margin-top:5rem}
   <div class="caps rv" id="caps"></div>
 </section>
 
+<!-- ═════════ FAQ (Answer Engine Optimization) ═════════ -->
+<section class="sec wrap faq" id="faq" aria-labelledby="faq-h">
+  <div class="sec-head rv">
+    <div>
+      <div class="eyebrow mono">Frequently asked</div>
+      <h2 class="h2" id="faq-h">Answers to <span class="serif">common questions</span></h2>
+    </div>
+  </div>
+  <div class="faq" id="faq-list">
+    <details class="rv">
+      <summary><span class="q">What does a Solutions Architect do?</span></summary>
+      <div class="a">I design and architect systems that connect business goals to technical execution — translating requirements into structure, choosing the right components, and guiding teams from concept to production. My focus is HR & talent products, enterprise systems and workflow automation.</div>
+    </details>
+    <details class="rv">
+      <summary><span class="q">Where are you based, and what's your time zone?</span></summary>
+      <div class="a">I'm based in Manila, Philippines (GMT+8) and available to clients globally. I've been working in the web industry since 2006.</div>
+    </details>
+    <details class="rv">
+      <summary><span class="q">What is n8n, and how do you use it?</span></summary>
+      <div class="a">n8n is a workflow automation platform. I build n8n flows that handle repetitive HR and operations work — employee notifications, talent-to-role matching, run logging and auto-generated tasks — so teams can focus on higher-value work.</div>
+    </details>
+    <details class="rv">
+      <summary><span class="q">What industries do you specialize in?</span></summary>
+      <div class="a">HR & talent technology, enterprise systems, workflow automation and digital transformation. Past work spans health apps (mWell), job marketplaces (NXT, Career.com), timekeeping, rate cards and fashion e-commerce.</div>
+    </details>
+    <details class="rv">
+      <summary><span class="q">Are you open to freelance or contract work?</span></summary>
+      <div class="a">Yes — I'm open to project collaborations, architecture consulting and design partnerships. Get in touch via the Contact section or email me directly.</div>
+    </details>
+    <details class="rv">
+      <summary><span class="q">How do you approach a new project?</span></summary>
+      <div class="a">I start by understanding the business problem, then define the solution architecture, design the experience, implement and validate with usability testing. Every engagement balances technical strategy with clear communication.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ═════════ Blog / Insights ═════════ -->
+<section class="sec wrap blog" id="blog" aria-labelledby="blog-h">
+  <div class="sec-head rv">
+    <div>
+      <div class="eyebrow mono">Insights</div>
+      <h2 class="h2" id="blog-h">Notes on <span class="serif">architecture & automation</span></h2>
+    </div>
+    <div class="blog-search rv">
+      <svg aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" id="blog-search" placeholder="Search articles…" aria-label="Search blog posts" autocomplete="off">
+    </div>
+  </div>
+  <div class="blog-grid" id="blog-grid"></div>
+  <p class="empty" id="blog-empty" hidden>No articles match your search.</p>
+</section>
+
+<!-- ═════════ Hire / Lead Gen ═════════ -->
+<section class="hire wrap rv" id="hire" aria-labelledby="hire-h">
+  <div class="eyebrow mono">Let's work together</div>
+  <h2 class="contact-h" id="hire-h">Ready to build<br>something <span class="serif">together.</span></h2>
+  <p class="rv">Open to project collaborations, architecture consulting and design partnerships. Based in Manila, available globally.</p>
+  <div class="hire-row rv">
+    <a href="#work" class="btn btn-solid">View my projects</a>
+    <a href="#contact" class="btn btn-line">Discuss a project</a>
+    <a href="#" class="btn btn-line" id="download-resume">Download résumé</a>
+    <a href="mailto:mg.catuiran@gmail.com" class="btn btn-line">Request a consultation</a>
+  </div>
+</section>
+
 <!-- ═════════ Contact ═════════ -->
 <section class="contact" id="contact" aria-labelledby="contact-h">
   <div class="contact-ring" aria-hidden="true"></div>
@@ -499,6 +773,13 @@ section{scroll-margin-top:5rem}
     <div class="mail-row rv">
       <a class="mail" href="mailto:mg.catuiran@gmail.com">mg.catuiran@gmail.com</a>
       <button class="btn btn-line" data-copy>Copy</button>
+      <a class="btn btn-line" id="contact-download-resume" href="#">Download résumé</a>
+    </div>
+    <div class="social rv" style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-top:2.5rem">
+      <span class="mono">Connect</span>
+      <a href="https://linkedin.com/in/meltz90" target="_blank" rel="noopener" class="icon-btn social-link" aria-label="LinkedIn" style="padding:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.784 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+      <a href="https://github.com/meltz90" target="_blank" rel="noopener" class="icon-btn social-link" aria-label="GitHub" style="padding:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-1.332-.395-1.036.742-1.753 1.328-1.753 1.085 0 2.018.797 2.342 1.055.876-.692 1.16-1.802 1.16-1.802 0-.215-.008-.427-.026-.784 3.268-.374 5.883-1.61 5.883-1.61 3.998.558 6.828 2.609 6.828 2.609 1.48 2.227 2.065 4.36 1.43 5.547-.114.43-.54.782-.965 1.095-.122-.258-.244-.502-.366-.768 1.886-.158 3.304-1.134 3.304-1.134-.118-.33-.2-.692-.28-.938-.29-.354-.62-.614-.896-.85-.972-.615-1.63-.82-1.96-.82-1.03 0-1.433.706-1.433 1.584 0 .577.407.92.667 1.248.209.276.584.426.92.491 1.335.56 2.295 1.041 3.177 1.268 0-.244-.026-.47-.026-.942 0-1.042-.377-1.984-1.028-2.688-.1-.25-.247-.433-.391-.499 2.353 1.195 4.655 1.794 4.655 1.794 1.747 1.249 2.782 1.005 3.736.675.186-.507.29-1.07.29-1.07 0-5.302-3.438-9.8-8.205-9.8z"/></svg></a>
+      <a href="mailto:mg.catuiran@gmail.com" class="icon-btn social-link" aria-label="Email" style="padding:0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></a>
     </div>
   </div>
 </section>
@@ -606,6 +887,73 @@ const CAPS = [
 ];
 const MARQUEE = ['UI/UX Design','System Architecture','HR & Talent Tech','n8n Automation','Design Systems','Mobile Apps','Pre-Sales Strategy','Prototyping'];
 
+/* ═════════════════════════ Blog content ═════════════════════════
+   Content templates for AI automation, enterprise architecture, n8n,
+   HRIS transformation, system integration and digital transformation.   */
+const BLOG = [
+  {
+    id:'ai-n8n-hr-guide',
+    title:'AI Workflow Automation with n8n: A Practical Guide for HR Teams',
+    date:'2027-01-15',
+    updated:'2027-01-15',
+    category:'Automation',
+    excerpt:'How HR teams can use n8n to automate employee notifications, welcome emails, new-hire task generation and compliance alerts — without writing a custom integration.',
+    read:'6 min read',
+    anchor:'#blog/ai-n8n-hr-guide'
+  },
+  {
+    id:'hris-transformation',
+    title:'HRIS Transformation: Modernizing Talent Systems Without Disruption',
+    date:'2026-09-10',
+    updated:'2026-10-03',
+    category:'HR Tech',
+    excerpt:'A framework for replacing legacy HR platforms incrementally, keeping payroll and employee data intact while rolling out modern self-service experiences.',
+    read:'8 min read',
+    anchor:'#blog/hris-transformation'
+  },
+  {
+    id:'design-systems-enterprise',
+    title:'Design Systems for Enterprise: Scaling UI Across Product Teams',
+    date:'2026-05-20',
+    updated:'2026-05-20',
+    category:'Design Systems',
+    excerpt:'Component libraries, design tokens and governance that keep distributed product teams aligned and shipping fast.',
+    read:'7 min read',
+    anchor:'#blog/design-systems-enterprise'
+  },
+  {
+    id:'systems-integration-hr',
+    title:'Systems Integration: Connecting Legacy HR Platforms with Modern Automation',
+    date:'2025-11-02',
+    updated:'2025-11-02',
+    category:'Systems Integration',
+    excerpt:'Patterns for integrating on-premise HRIS with cloud automation, including webhooks, scheduled syncs and error handling.',
+    read:'9 min read',
+    anchor:'#blog/systems-integration-hr'
+  },
+  {
+    id:'digital-transformation-people-ops',
+    title:'Digital Transformation in People Operations: A Case Framework',
+    date:'2025-06-18',
+    updated:'2025-06-18',
+    category:'Digital Transformation',
+    excerpt:'A structured approach to assessing people-operations maturity, prioritizing automation opportunities and measuring business impact.',
+    read:'7 min read',
+    anchor:'#blog/digital-transformation-people-ops'
+  }
+];
+
+/* ═════════════════════════ Analytics configuration ═════════════════════════
+   Replace placeholder values with your own IDs. GitHub Pages supports only
+   client-side snippets; no server-side dependencies are introduced.            */
+const ANALYTICS = {
+  ga4: 'G-XXXXXXXXXX',      // Google Analytics 4 measurement ID (owner to configure)
+  gsc: 'XXXXXXXXXXXXXX',    // Google Search Console verification (owner to configure)
+  bing: 'XXXXXXXXXXXXXX',   // Bing Webmaster Tools verification (owner to configure)
+  clarity: 'XXXXXXXXXX',    // Microsoft Clarity project ID (owner to configure)
+  enabled: false            // Set to true after adding real IDs
+};
+
 /* ═════════════════════════ Helpers ═════════════════════════ */
 const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
@@ -622,6 +970,17 @@ async function copyEmail(){
   catch { location.href = 'mailto:' + EMAIL; }
 }
 $$('[data-copy]').forEach(b => b.addEventListener('click', copyEmail));
+
+function downloadResume(){
+  // TODO(owner): add a résumé PDF (e.g. assets/resume.pdf) and update these hrefs.
+  // The placeholder tracks a resume_download event in analytics when configured.
+  try{ window.gtag?.('event','resume_download',{method:'click'}); }catch(e){}
+  toast('Résumé download coming soon — add assets/resume.pdf and update the link.');
+}
+$$('#download-resume, #contact-download-resume').forEach(b => b.addEventListener('click', (e)=>{
+  e.preventDefault();
+  downloadResume();
+}));
 $$('[data-year]').forEach(el => el.textContent = Math.max(new Date().getFullYear(), 2026));
 if (!/Mac|iPhone|iPad/.test(navigator.platform)) $$('[data-kbd]').forEach(k => k.textContent = 'Ctrl K');
 
@@ -657,7 +1016,7 @@ $('#marquee').innerHTML = [...MARQUEE, ...MARQUEE].map(t=>`<span>${t}</span>`).j
 const FEATURED = ['rate','hr','ipro','mobile','nxt'].map(id => PROJECTS.find(p=>p.id===id));
 const sc = $('#showcase'), bar = $('#showcase-bar');
 FEATURED.forEach((p,i) => {
-  const img = new Image(); img.src = thumb(p); img.alt = ''; if (i>0) img.loading = 'lazy';
+  const img = new Image(); img.src = thumb(p); img.alt = `${p.title}: featured project screen`; if (i>0) img.loading = 'lazy';
   sc.insertBefore(img, sc.firstChild);
   bar.insertAdjacentHTML('beforeend','<i><b></b></i>');
 });
@@ -738,6 +1097,49 @@ $('#caps').innerHTML = CAPS.map(([t,d],i) => `
       <span class="plus" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
     <div class="cap-body"><p>${d}</p></div>
   </details>`).join('');
+
+/* ═════════════════════════ Blog rendering + search ═════════════════════════ */
+function renderBlog(){
+  const q = $('#blog-search').value.trim().toLowerCase();
+  const filtered = BLOG.filter(b =>
+    !q || b.title.toLowerCase().includes(q) || b.excerpt.toLowerCase().includes(q) || b.category.toLowerCase().includes(q)
+  );
+  $('#blog-grid').innerHTML = filtered.map(b => `
+    <article class="blog-card rv">
+      <div class="blog-card-body">
+        <div class="blog-meta mono">${b.category} · ${b.read}</div>
+        <h3 class="blog-title">${esc(b.title)}</h3>
+        <p class="blog-excerpt">${esc(b.excerpt)}</p>
+        <a href="${b.anchor}" class="btn btn-line" style="height:40px;width:fit-content">Read article →</a>
+      </div>
+    </article>`).join('');
+  $('#blog-empty').hidden = filtered.length>0;
+}
+$('#blog-search').addEventListener('input', renderBlog);
+renderBlog();
+
+/* ═════════════════════════ Analytics init (placeholders) ═════════════════════════ */
+function initAnalytics(){
+  if (!ANALYTICS.enabled) return;
+  // Google Analytics 4
+  if (ANALYTICS.ga4 !== 'G-XXXXXXXXXX'){
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+      var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer',ANALYTICS.ga4);
+  }
+  // Example event helpers (call on relevant interactions):
+  // window.gtag?.('event','resume_download'); window.gtag?.('event','contact_submit');
+  // window.gtag?.('event','linkedin_click'); window.gtag?.('event','project_view');
+  // Microsoft Clarity
+  if (ANALYTICS.clarity !== 'XXXXXXXXXX'){
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window,document,"clarity","script",ANALYTICS.clarity);
+  }
+}
+initAnalytics();
 
 /* ═════════════════════════ Viewer ═════════════════════════ */
 const viewer = $('#viewer'); let vi = 0, lastFocus = null;

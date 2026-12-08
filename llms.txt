@@ -1,0 +1,27 @@
+# melz90.github.io — Mel Catuiran
+
+## Portfolio (single page)
+- Home: https://meltz90.github.io/ — Solutions Architect & UI/UX Designer based in Manila, Philippines. HR & talent products, enterprise systems, workflow automation since 2006.
+- Work: https://meltz90.github.io/#work — Selected projects index (2016–2026): systems, automation, mobile, web.
+- About: https://meltz90.github.io/#about — Background, toolkit, years of experience, specialty domain.
+- Capabilities: https://meltz90.github.io/#capabilities — UI/UX Design, System Architecture, Workflow Automation (n8n), HR Tech, Mobile App Design, Design Systems, Pre-Sales & Strategy.
+- Contact: https://meltz90.github.io/#contact — Email: mg.catuiran@gmail.com. Open to project collaborations, architecture consulting and design partnerships.
+
+## Key topics
+Solutions Architect Philippines, AI Automation Specialist Philippines, AI Workflow Automation Specialist, n8n Automation Specialist, Systems Architect, Enterprise Solutions Architect, Systems Integration Specialist, Digital Transformation Specialist, HRIS Solutions Architect, Business Process Automation, AI Implementation Specialist, IT Solutions Consultant.
+
+## Projects (selected)
+- Rate Card Calculator (2026, systems) — Internal pricing tool for client rate cards, contribution ledgers, portfolio views, dark dashboard UI.
+- Events Management System (2026, systems) — Event registration and check-in platform.
+- HR Notification (2026, automation) — Daily n8n workflow for employee alerts, welcome emails and new-hire tasks.
+- Bench Management Automation (2026, automation) — Daily n8n flow matching available talent to open roles.
+- Promodiser Time Keeping (2024, systems) — Custom timekeeping system for field promodisers with compliance scorecard.
+- mWell: Black Theme (2024, mobile) — Dark-theme exploration of the mWell health app home screen.
+- mWell (2024, mobile) — Patient-side flows for finding doctors and managing consultations.
+- NXT Job Platform (2023, web) — Job marketplace for talent and clients.
+- Career.com (2020, mobile) — Mobile job-search experience.
+- Visual Concepts (2017, web) — Fashion e-commerce storefront.
+- Brand Culture (2016, web) — Fashion e-commerce concept.
+
+## Contact
+Email: mg.catuiran@gmail.com. Based in Manila, GMT+8. Available globally.

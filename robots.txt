@@ -1,0 +1,11 @@
+# robots.txt for meltz90.github.io (Mel Catuiran portfolio)
+# Configure your canonical domain in index.html (canonical tag, sitemap, structured data).
+
+User-agent: *
+Allow: /
+
+# Disallow non-public / administrative paths if any exist in the future.
+Disallow:
+
+# Sitemap location (update the domain to match your GitHub Pages custom domain, if any).
+Sitemap: https://meltz90.github.io/sitemap.xml
