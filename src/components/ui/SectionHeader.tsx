@@ -27,9 +27,9 @@ export function SectionHeader({
         {heading}
       </h2>
       {description && (
-        <p className="text-text-secondary leading-relaxed">
+        <div className="text-text-secondary leading-relaxed">
           {description}
-        </p>
+        </div>
       )}
     </div>
   )
