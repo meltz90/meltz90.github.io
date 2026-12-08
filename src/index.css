@@ -3,6 +3,13 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --section: clamp(4rem, 6vw, 6rem);
+    --section-sm: clamp(3rem, 5vw, 5rem);
+    --section-lg: clamp(5rem, 8vw, 8rem);
+    --section-xl: clamp(6rem, 10vw, 10rem);
+  }
+
   html {
     scroll-behavior: smooth;
     text-rendering: optimizeLegibility;

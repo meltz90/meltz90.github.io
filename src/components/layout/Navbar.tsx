@@ -16,11 +16,57 @@ export function Navbar() {
 
   const closeMenu = () => setIsOpen(false)
 
+  const isAnchor = (href: string) => href.includes('#')
+
   const isActive = (href: string) => {
-    if (href.startsWith('/#')) {
-      return activeId === href.slice(2)
+    if (isAnchor(href)) {
+      return activeId === href.split('#')[1]
     }
     return location.pathname === href
+  }
+
+  const handleAnchorClick = (hash: string, close: () => void) => {
+    close()
+    const id = hash.split('#')[1]
+    const el = document.getElementById(id)
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' })
+    }
+  }
+
+  const NavLink = ({ item, close }: { item: (typeof navItems)[number]; close: () => void }) => {
+    if (isAnchor(item.href)) {
+      return (
+        <a
+          key={item.label}
+          href={item.href}
+          onClick={() => handleAnchorClick(item.href, close)}
+          className={cn(
+            'text-sm font-medium transition-colors',
+            isActive(item.href)
+              ? 'text-accent'
+              : 'text-text-secondary hover:text-text-primary',
+          )}
+        >
+          {item.label}
+        </a>
+      )
+    }
+    return (
+      <Link
+        key={item.label}
+        to={item.href}
+        onClick={close}
+        className={cn(
+          'text-sm font-medium transition-colors',
+          isActive(item.href)
+            ? 'text-accent'
+            : 'text-text-secondary hover:text-text-primary',
+        )}
+      >
+        {item.label}
+      </Link>
+    )
   }
 
   return (
@@ -38,19 +84,7 @@ export function Navbar() {
             {/* Desktop navigation */}
             <div className="hidden md:flex items-center gap-6">
               {navItems.map((item) => (
-                <Link
-                  key={item.label}
-                  to={item.href}
-                  onClick={closeMenu}
-                  className={cn(
-                    'text-sm font-medium transition-colors',
-                    isActive(item.href)
-                      ? 'text-accent'
-                      : 'text-text-secondary hover:text-text-primary',
-                  )}
-                >
-                  {item.label}
-                </Link>
+                <NavLink key={item.label} item={item} close={closeMenu} />
               ))}
               <ThemeToggle />
               {personal.cvFile && (
@@ -94,14 +128,7 @@ export function Navbar() {
             </Link>
             <div className="space-y-4">
               {navItems.map((item) => (
-                <Link
-                  key={item.label}
-                  to={item.href}
-                  onClick={closeMenu}
-                  className="block text-lg font-medium text-text-secondary hover:text-accent transition-colors"
-                >
-                  {item.label}
-                </Link>
+                <NavLink key={item.label} item={item} close={closeMenu} />
               ))}
               <ThemeToggle />
               {personal.cvFile && (
